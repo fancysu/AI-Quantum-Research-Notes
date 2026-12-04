@@ -148,6 +148,28 @@
 
 **Quantum-inspired Image Processing（量子启发式图像处理）**：借鉴量子计算或量子力学相关思想设计图像处理算法，不一定需要真实量子硬件。
 
+## 8. Time Series Forecasting & QuantumTime | 时间序列预测与量子时间索引模型
+
+**INR（Implicit Neural Representation，隐式神经表示）**：利用神经网络学习连续函数，通过输入时间或空间坐标，输出对应的信号特征或数值。
+
+**DeepTIMe（Deep Time-index Model，深度时间索引模型）**：利用傅里叶特征编码和经典神经网络学习时间表示，并通过岭回归完成时间序列预测。
+
+**QINR（Quantum Implicit Neural Representation，量子隐式神经表示）**：将参数化量子电路与经典神经网络相结合，学习时间坐标到特征表示的映射。
+
+**QuantumTime（Quantum Time-index Model with Reservoir，量子储备池时间索引模型）**：结合 QINR、ESN 和岭回归，实现长期时间序列预测的量子—经典混合模型。
+
+**ESN（Echo State Network，回声状态网络）**：一种基于储备池计算的循环神经网络，通过动态状态捕捉时间序列中的历史依赖关系。
+
+**Reservoir Computing（储备池计算）**：利用固定或部分固定的动态网络提取时序特征，通常只需训练少量读出参数。
+
+**Fourier Features（傅里叶特征）**：利用不同频率的正弦和余弦函数对时间坐标进行编码，以表示周期性及复杂变化规律。
+
+**SIREN（Sinusoidal Representation Network，正弦表示网络）**：使用正弦函数作为激活函数的神经网络，适合学习连续信号及其复杂变化。
+
+**Data Re-uploading（数据重上传）**：在量子电路的不同层中重复编码输入数据，以增强量子特征的表达能力。
+
+**Distribution Shift（分布漂移）**：不同时间段的数据统计分布发生变化，例如均值、波动程度或周期规律发生改变。
+
 ---
 
 ## Terminology Maintenance | 术语维护说明
